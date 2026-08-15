@@ -501,8 +501,6 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 ## Competitive Programming
 
-<p><em>Replace the handles below with your real profile usernames on each platform — the badges render live once the handle is correct.</em></p>
-
 <div align="center">
 
 <a href="https://leetcode.com/Mithun0017"><img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=58A6FF" title="LeetCode profile" alt="LeetCode"/></a>
