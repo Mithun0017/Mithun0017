@@ -30,7 +30,7 @@
 
 <br/>
 
-## <img src="https://img.shields.io/badge/-01-0D1117?style=flat-square&color=58A6FF" height="20"/> About Me
+## About Me
 
 B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, building a multidisciplinary portfolio across **AI/ML, data science, cloud, cybersecurity, full stack development, UI/UX, graphic design, motion graphics, and video editing**. I like turning ideas into real, working products — and backing that up with hands-on certifications along the way.
 
@@ -485,7 +485,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 <!--                              END                                        -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
-## <img src="https://img.shields.io/badge/-03-0D1117?style=flat-square&color=58A6FF" height="20"/> Certifications
+## Certifications
 
 - 🧠 19 Anthropic Skilljar certifications — Claude development, Anthropic API, agentic AI, MCP, AWS Bedrock, Google Cloud Vertex AI
 - 📊 IBM SkillsBuild Data Analytics track (7 courses)
@@ -499,7 +499,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <br/>
 
-## <img src="https://img.shields.io/badge/-04-0D1117?style=flat-square&color=58A6FF" height="20"/> Competitive Programming
+## Competitive Programming
 
 <p><em>Replace the handles below with your real profile usernames on each platform — the badges render live once the handle is correct.</em></p>
 
@@ -524,7 +524,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <br/>
 
-## <img src="https://img.shields.io/badge/-05-0D1117?style=flat-square&color=58A6FF" height="20"/> GitHub Dashboard
+## GitHub Dashboard
 
 <div align="center">
 
@@ -553,7 +553,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <div align="center">
 
-## <img src="https://img.shields.io/badge/-06-0D1117?style=flat-square&color=58A6FF" height="20"/> Let's Connect
+## Let's Connect
 
 <p>
   <a href="https://github.com/Mithun0017"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="GitHub"/></a>
