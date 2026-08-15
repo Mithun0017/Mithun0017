@@ -49,98 +49,409 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <br/>
 
-## <img src="https://img.shields.io/badge/-02-0D1117?style=flat-square&color=58A6FF" height="20"/> Tech Stack
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                         TECH ARSENAL                                   -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
 
-<div align="center">
+<h2 align="center">
+  ⚡ TECH ARSENAL
+</h2>
 
-**Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=py,js,ts,cpp,mysql" alt="Languages" height="50"/>
-
-<br/><br/>
-
-**Frontend**
-<br/>
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind" alt="Frontend" height="50"/>
-
-<br/><br/>
-
-**Backend & Frameworks**
-<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,django,nodejs,qt" alt="Backend" height="50"/>
-
-<br/><br/>
-
-**AI · ML · Data Science**
-<br/>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,pandas,numpy" alt="AI/ML" height="50"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/Google_Gemini_API-0D1117?style=for-the-badge&logo=googlegemini&logoColor=58A6FF" title="Google Gemini API" alt="Gemini"/> <img src="https://img.shields.io/badge/Anthropic_API-0D1117?style=for-the-badge&logo=anthropic&logoColor=8B5CF6" title="Anthropic API / Claude" alt="Anthropic API"/>
-
-<br/><br/>
-
-**Databases & Cloud**
-<br/>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,aws,gcp" alt="Databases & Cloud" height="50"/>
-
-<br/><br/>
-
-**DevOps, Tools & Data Platforms**
-<br/>
-<img src="https://skillicons.dev/icons?i=git,githubactions,docker,vscode" alt="DevOps & Tools" height="50"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/Excel_VBA-0D1117?style=for-the-badge&logo=microsoftexcel&logoColor=38BDF8" title="Excel VBA / Power Query / Power Pivot" alt="Excel VBA"/>
-
-<br/><br/>
-
-**Design & Creative**
-<br/>
-<img src="https://skillicons.dev/icons?i=figma,ai,ps,ae,pr" alt="Design & Creative" height="50"/>
-
-<br/><br/>
-
-**Programming Languages & Databases**
-<br/>
-<img src="https://skillicons.dev/icons?i=py,c,cpp,html,css,js,mysql" alt="Languages & Databases" height="50"/>
-
-<br/><br/>
-
-**Adobe CS3 Master Collection**
-<br/>
-<img src="https://skillicons.dev/icons?i=ps,ai,ae,pr" alt="Adobe (icon-supported)" height="50"/>
-<img src="https://github.com/Mithun0017/Mithun0017/raw/main/assets/icons/indesign.png" alt="InDesign" height="50"/>
-<img src="https://github.com/Mithun0017/Mithun0017/raw/main/assets/icons/flash.png" alt="Flash Professional" height="50"/>
-<img src="https://github.com/Mithun0017/Mithun0017/raw/main/assets/icons/dreamweaver.png" alt="Dreamweaver" height="50"/>
-<img src="https://github.com/Mithun0017/Mithun0017/raw/main/assets/icons/fireworks.png" alt="Fireworks" height="50"/>
-<br/><br/>
-<img src="https://github.com/Mithun0017/Mithun0017/raw/main/assets/icons/encore.png" alt="Encore" height="50"/>
-<img src="https://github.com/Mithun0017/Mithun0017/raw/main/assets/icons/soundbooth.png" alt="Soundbooth" height="50"/>
-<img src="https://github.com/Mithun0017/Mithun0017/raw/main/assets/icons/acrobat.png" alt="Acrobat Pro" height="50"/>
-<img src="https://github.com/Mithun0017/Mithun0017/raw/main/assets/icons/bridge.png" alt="Bridge" height="50"/>
-<br/><br/>
-<img src="https://github.com/Mithun0017/Mithun0017/raw/main/assets/icons/device-central.png" alt="Device Central" height="50"/>
-<img src="https://github.com/Mithun0017/Mithun0017/raw/main/assets/icons/version-cue.png" alt="Version Cue" height="50"/>
-
-<br/><br/>
-
-**Microsoft Office 2019 Professional Plus**
-<br/>
-<img src="https://github.com/Mithun0017/Mithun0017/raw/main/assets/icons/word.png" alt="Word" height="50"/>
-<img src="https://github.com/Mithun0017/Mithun0017/raw/main/assets/icons/excel.png" alt="Excel" height="50"/>
-<img src="https://github.com/Mithun0017/Mithun0017/raw/main/assets/icons/powerpoint.png" alt="PowerPoint" height="50"/>
-<img src="https://github.com/Mithun0017/Mithun0017/raw/main/assets/icons/outlook.png" alt="Outlook" height="50"/>
-<br/><br/>
-<img src="https://github.com/Mithun0017/Mithun0017/raw/main/assets/icons/onenote.png" alt="OneNote" height="50"/>
-<img src="https://github.com/Mithun0017/Mithun0017/raw/main/assets/icons/publisher.png" alt="Publisher" height="50"/>
-<img src="https://github.com/Mithun0017/Mithun0017/raw/main/assets/icons/access.png" alt="Access" height="50"/>
-
-</div>
+<p align="center">
+  <i>Technologies, frameworks, libraries & creative tools I work with</i>
+</p>
 
 <br/>
 
-<img src="https://github.com/Mithun0017/Mithun0017/raw/main/assets/divider.svg" width="100%" alt="" />
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!-- PROGRAMMING LANGUAGES                                                  -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+
+<h3 align="center">💻 Programming Languages</h3>
+
+<p align="center">
+
+<a href="https://en.cppreference.com/w/c/language" title="C">
+  <img src="assets/icons/programming/C_Logo" width="65" height="65" alt="C"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://isocpp.org/" title="C++">
+  <img src="assets/icons/programming/C++_logo" width="65" height="65" alt="C++"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://www.oracle.com/java/" title="Java">
+  <img src="assets/icons/programming/Java-Logo.svg" width="65" height="65" alt="Java"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript">
+  <img src="assets/icons/programming/JavaScript-logo" width="65" height="65" alt="JavaScript"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://kotlinlang.org/" title="Kotlin">
+  <img src="assets/icons/programming/Kotlin_Icon" width="65" height="65" alt="Kotlin"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://www.php.net/" title="PHP">
+  <img src="assets/icons/programming/new-php-logo" width="65" height="65" alt="PHP"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://www.python.org/" title="Python">
+  <img src="assets/icons/programming/python-logo-only" width="65" height="65" alt="Python"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://www.typescriptlang.org/" title="TypeScript">
+  <img src="assets/icons/programming/typescript_logo_2020" width="65" height="65" alt="TypeScript"/>
+</a>
+
+</p>
 
 <br/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!-- WEB DEVELOPMENT                                                        -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+
+<h3 align="center">🌐 Web Development</h3>
+
+<p align="center">
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5">
+  <img src="assets/icons/web/HTML5_logo_and_wordmark.svg" width="65" height="65" alt="HTML5"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3">
+  <img src="assets/icons/web/CSS3_logo_and_wordmark.svg" width="65" height="65" alt="CSS3"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://react.dev/" title="React">
+  <img src="assets/icons/web/React-icon.svg" width="65" height="65" alt="React"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://tailwindcss.com/" title="Tailwind CSS">
+  <img src="assets/icons/web/Tailwind_CSS_Logo" width="65" height="65" alt="Tailwind CSS"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://www.chartjs.org/" title="Chart.js">
+  <img src="assets/icons/web/Chart.js_logo" width="65" height="65" alt="Chart.js"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://vite.dev/" title="Vite">
+  <img src="assets/icons/web/Vitejs-logo" width="65" height="65" alt="Vite"/>
+</a>
+
+</p>
+
+<br/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!-- BACKEND DEVELOPMENT                                                    -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+
+<h3 align="center">⚙️ Backend Development</h3>
+
+<p align="center">
+
+<a href="https://www.djangoproject.com/" title="Django">
+  <img src="assets/icons/backend/Django_logo" width="65" height="65" alt="Django"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://flask.palletsprojects.com/" title="Flask">
+  <img src="assets/icons/backend/Flask_logo" width="65" height="65" alt="Flask"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://nodejs.org/" title="Node.js">
+  <img src="assets/icons/backend/Node.js_logo" width="65" height="65" alt="Node.js"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://spring.io/projects/spring-boot" title="Spring Boot">
+  <img src="assets/icons/backend/Spring_Boot" width="65" height="65" alt="Spring Boot"/>
+</a>
+
+</p>
+
+<br/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!-- DATABASES                                                              -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+
+<h3 align="center">🗄️ Databases</h3>
+
+<p align="center">
+
+<a href="https://www.mysql.com/" title="MySQL">
+  <img src="assets/icons/databases/Database-mysql" width="65" height="65" alt="MySQL"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://www.mysql.com/" title="MySQL">
+  <img src="assets/icons/databases/logo-mysql-170x115" width="65" height="65" alt="MySQL"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://www.mongodb.com/" title="MongoDB">
+  <img src="assets/icons/databases/MongoDB_Logo" width="65" height="65" alt="MongoDB"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://www.postgresql.org/" title="PostgreSQL">
+  <img src="assets/icons/databases/Postgresql_elephant" width="65" height="65" alt="PostgreSQL"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://www.sqlite.org/" title="SQLite">
+  <img src="assets/icons/databases/SQLite_Logo_4" width="65" height="65" alt="SQLite"/>
+</a>
+
+</p>
+
+<br/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!-- AI & MACHINE LEARNING                                                  -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+
+<h3 align="center">🤖 AI & Machine Learning</h3>
+
+<p align="center">
+
+<a href="https://www.tensorflow.org/" title="TensorFlow">
+  <img src="assets/icons/ai-ml/TensorFlow_logo" width="65" height="65" alt="TensorFlow"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://keras.io/" title="Keras">
+  <img src="assets/icons/ai-ml/Keras_logo" width="65" height="65" alt="Keras"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://opencv.org/" title="OpenCV">
+  <img src="assets/icons/ai-ml/OpenCV_logo_white" width="65" height="65" alt="OpenCV"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://scikit-learn.org/" title="Scikit-learn">
+  <img src="assets/icons/ai-ml/Scikit_learn_logo_small" width="65" height="65" alt="Scikit-learn"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://numpy.org/" title="NumPy">
+  <img src="assets/icons/ai-ml/NumPy_logo_2020" width="65" height="65" alt="NumPy"/>
+</a>
+
+</p>
+
+<br/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!-- DATA SCIENCE & ANALYTICS                                               -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+
+<h3 align="center">📊 Data Science & Analytics</h3>
+
+<p align="center">
+
+<a href="https://pandas.pydata.org/" title="Pandas">
+  <img src="assets/icons/data-science/Pandas_logo" width="65" height="65" alt="Pandas"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://scipy.org/" title="SciPy">
+  <img src="assets/icons/data-science/SCIPY_2" width="65" height="65" alt="SciPy"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://matplotlib.org/" title="Matplotlib">
+  <img src="assets/icons/data-science/Matplotlib_icon" width="65" height="65" alt="Matplotlib"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://seaborn.pydata.org/" title="Seaborn">
+  <img src="assets/icons/data-science/logo-seaborn" width="65" height="65" alt="Seaborn"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://www.microsoft.com/en-us/power-platform/products/power-bi" title="Power BI">
+  <img src="assets/icons/microsoft/New_Power_BI_Logo" width="65" height="65" alt="Power BI"/>
+</a>
+
+</p>
+
+<br/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!-- DESKTOP DEVELOPMENT                                                    -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+
+<h3 align="center">🖥️ Desktop Development</h3>
+
+<p align="center">
+
+<a href="https://www.qt.io/" title="Qt / PyQt">
+  <img src="assets/icons/desktop/Python_and_Qt" width="65" height="65" alt="Python & Qt"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://openjfx.io/" title="JavaFX">
+  <img src="assets/icons/desktop/JavaFX_text_logo" width="75" height="65" alt="JavaFX"/>
+</a>
+
+</p>
+
+<br/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!-- ADOBE CREATIVE SUITE                                                   -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+
+<h3 align="center">🎨 Adobe Creative Suite</h3>
+
+<p align="center">
+
+<a title="Adobe Photoshop">
+  <img src="assets/icons/adobe/Adobe_Photoshop_CS3_icon" width="60" alt="Adobe Photoshop"/>
+</a>
+&nbsp;&nbsp;
+
+<a title="Adobe Illustrator">
+  <img src="assets/icons/adobe/Adobe_Illustrator_CS3_icon" width="60" alt="Adobe Illustrator"/>
+</a>
+&nbsp;&nbsp;
+
+<a title="Adobe InDesign">
+  <img src="assets/icons/adobe/Adobe_InDesign_CS3_icon" width="60" alt="Adobe InDesign"/>
+</a>
+&nbsp;&nbsp;
+
+<a title="Adobe Premiere Pro">
+  <img src="assets/icons/adobe/Adobe_Premiere_Pro_CS3_icon" width="60" alt="Adobe Premiere Pro"/>
+</a>
+&nbsp;&nbsp;
+
+<a title="Adobe After Effects">
+  <img src="assets/icons/adobe/Adobe_After_Effects_CS3_icon" width="60" alt="Adobe After Effects"/>
+</a>
+
+<br/><br/>
+
+<a title="Adobe Dreamweaver">
+  <img src="assets/icons/adobe/Adobe_Dreamweaver_CS3_icon" width="60" alt="Adobe Dreamweaver"/>
+</a>
+&nbsp;&nbsp;
+
+<a title="Adobe Fireworks">
+  <img src="assets/icons/adobe/Adobe_Fireworks_CS3_icon" width="60" alt="Adobe Fireworks"/>
+</a>
+&nbsp;&nbsp;
+
+<a title="Adobe Flash Professional">
+  <img src="assets/icons/adobe/Adobe_Flash_Professional_CS3_icon" width="60" alt="Adobe Flash Professional"/>
+</a>
+&nbsp;&nbsp;
+
+<a title="Adobe Encore">
+  <img src="assets/icons/adobe/Adobe_Encore_CS3_icon" width="60" alt="Adobe Encore"/>
+</a>
+&nbsp;&nbsp;
+
+<a title="Adobe Acrobat">
+  <img src="assets/icons/adobe/Adobe_Acrobat_v8.0_icon" width="60" alt="Adobe Acrobat"/>
+</a>
+
+<br/><br/>
+
+<a title="Adobe Bridge">
+  <img src="assets/icons/adobe/Adobe_Bridge_CS3_icon" width="60" alt="Adobe Bridge"/>
+</a>
+&nbsp;&nbsp;
+
+<a title="Adobe Contribute">
+  <img src="assets/icons/adobe/Adobe_Contribute_CS3_icon" width="60" alt="Adobe Contribute"/>
+</a>
+&nbsp;&nbsp;
+
+<a title="Adobe InCopy">
+  <img src="assets/icons/adobe/Adobe_InCopy_CS3_icon" width="60" alt="Adobe InCopy"/>
+</a>
+&nbsp;&nbsp;
+
+<a title="Adobe OnLocation">
+  <img src="assets/icons/adobe/Adobe_OnLocation_CS3_icon" width="60" alt="Adobe OnLocation"/>
+</a>
+&nbsp;&nbsp;
+
+<a title="Adobe Soundbooth">
+  <img src="assets/icons/adobe/Adobe_SoundBooth_CS3_icon" width="60" alt="Adobe Soundbooth"/>
+</a>
+&nbsp;&nbsp;
+
+<a title="Adobe Ultra">
+  <img src="assets/icons/adobe/Adobe_Ultra_CS3_icon" width="60" alt="Adobe Ultra"/>
+</a>
+
+</p>
+
+<br/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!-- MICROSOFT OFFICE                                                       -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+
+<h3 align="center">📊 Microsoft Office</h3>
+
+<p align="center">
+
+<a title="Microsoft Word">
+  <img src="assets/icons/microsoft/Microsoft_Office_Word_(2019-2025)" width="60" alt="Microsoft Word"/>
+</a>
+&nbsp;&nbsp;
+
+<a title="Microsoft Excel">
+  <img src="assets/icons/microsoft/Microsoft_Office_Excel_(2019-2025)" width="60" alt="Microsoft Excel"/>
+</a>
+&nbsp;&nbsp;
+
+<a title="Microsoft PowerPoint">
+  <img src="assets/icons/microsoft/Microsoft_Office_PowerPoint_(2019-2025)" width="60" alt="Microsoft PowerPoint"/>
+</a>
+&nbsp;&nbsp;
+
+<a title="Microsoft Access">
+  <img src="assets/icons/microsoft/Microsoft_Office_Access_(2019-2025)" width="60" alt="Microsoft Access"/>
+</a>
+
+<br/><br/>
+
+<a title="Microsoft Outlook">
+  <img src="assets/icons/microsoft/Microsoft_Office_Outlook_(2018-2024)" width="60" alt="Microsoft Outlook"/>
+</a>
+&nbsp;&nbsp;
+
+<a title="Microsoft OneNote">
+  <img src="assets/icons/microsoft/Microsoft_Office_OneNote_(2019-2025)" width="60" alt="Microsoft OneNote"/>
+</a>
+&nbsp;&nbsp;
+
+<a title="Microsoft Publisher">
+  <img src="assets/icons/microsoft/Microsoft_Office_Publisher_(2019-present)" width="60" alt="Microsoft Publisher"/>
+</a>
+
+</p>
 
 ## <img src="https://img.shields.io/badge/-03-0D1117?style=flat-square&color=58A6FF" height="20"/> Certifications
 
