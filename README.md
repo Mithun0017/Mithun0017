@@ -474,13 +474,6 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <br>
 
-<p align="center">
-  <img src="assets/icons/microsoft/Microsoft_Office_Logo_(2019).png"
-       width="100"
-       alt="Microsoft Office"
-       title="Microsoft Office">
-</p>
-
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!--                              END                                        -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
