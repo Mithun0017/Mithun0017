@@ -59,7 +59,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
   <i>Technologies, frameworks, libraries & creative tools I work with</i>
 </p>
 
-<br/>
+<br>
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!--                        PROGRAMMING LANGUAGES                            -->
@@ -67,73 +67,51 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <h3 align="center">💻 Programming Languages</h3>
 
-<p align="center">
+<table align="center">
+<tr>
+<td align="center" width="110">
+<img src="assets/icons/programming/C_Logo.png" width="65" height="65" alt="C"><br>
+<sub><b>C</b></sub>
+</td>
 
-<img src="assets/icons/programming/C_Logo.png"
-     width="65"
-     height="65"
-     alt="C"
-     title="C"/>
+<td align="center" width="110">
+<img src="assets/icons/programming/C++_logo.png" width="65" height="65" alt="C++"><br>
+<sub><b>C++</b></sub>
+</td>
 
-&nbsp;&nbsp;&nbsp;
+<td align="center" width="110">
+<img src="assets/icons/programming/Java-Logo.svg.png" width="65" height="65" alt="Java"><br>
+<sub><b>Java</b></sub>
+</td>
 
-<img src="assets/icons/programming/C++_logo.png"
-     width="65"
-     height="65"
-     alt="C++"
-     title="C++"/>
+<td align="center" width="110">
+<img src="assets/icons/programming/JavaScript-logo.png" width="65" height="65" alt="JavaScript"><br>
+<sub><b>JavaScript</b></sub>
+</td>
 
-&nbsp;&nbsp;&nbsp;
+<td align="center" width="110">
+<img src="assets/icons/programming/Kotlin_Icon.png" width="65" height="65" alt="Kotlin"><br>
+<sub><b>Kotlin</b></sub>
+</td>
 
-<img src="assets/icons/programming/Java-Logo.svg.png"
-     width="65"
-     height="65"
-     alt="Java"
-     title="Java"/>
+<td align="center" width="110">
+<img src="assets/icons/programming/new-php-logo.png" width="65" height="65" alt="PHP"><br>
+<sub><b>PHP</b></sub>
+</td>
 
-&nbsp;&nbsp;&nbsp;
+<td align="center" width="110">
+<img src="assets/icons/programming/python-logo-only.png" width="65" height="65" alt="Python"><br>
+<sub><b>Python</b></sub>
+</td>
 
-<img src="assets/icons/programming/JavaScript-logo.png"
-     width="65"
-     height="65"
-     alt="JavaScript"
-     title="JavaScript"/>
+<td align="center" width="110">
+<img src="assets/icons/programming/Typescript_logo_2020.png" width="65" height="65" alt="TypeScript"><br>
+<sub><b>TypeScript</b></sub>
+</td>
+</tr>
+</table>
 
-&nbsp;&nbsp;&nbsp;
-
-<img src="assets/icons/programming/Kotlin_Icon.png"
-     width="65"
-     height="65"
-     alt="Kotlin"
-     title="Kotlin"/>
-
-&nbsp;&nbsp;&nbsp;
-
-<img src="assets/icons/programming/new-php-logo.png"
-     width="65"
-     height="65"
-     alt="PHP"
-     title="PHP"/>
-
-&nbsp;&nbsp;&nbsp;
-
-<img src="assets/icons/programming/python-logo-only.png"
-     width="65"
-     height="65"
-     alt="Python"
-     title="Python"/>
-
-&nbsp;&nbsp;&nbsp;
-
-<img src="assets/icons/programming/Typescript_logo_2020.png"
-     width="65"
-     height="65"
-     alt="TypeScript"
-     title="TypeScript"/>
-
-</p>
-
-<br/>
+<br>
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!--                           WEB DEVELOPMENT                               -->
@@ -141,57 +119,43 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <h3 align="center">🌐 Web Development</h3>
 
-<p align="center">
+<table align="center">
+<tr>
 
-<img src="assets/icons/web/HTML5_logo_and_wordmark.svg.png"
-     width="65"
-     height="65"
-     alt="HTML5"
-     title="HTML5"/>
+<td align="center" width="110">
+<img src="assets/icons/web/HTML5_logo_and_wordmark.svg.png" width="65" height="65" alt="HTML5"><br>
+<sub><b>HTML5</b></sub>
+</td>
 
-&nbsp;&nbsp;&nbsp;
+<td align="center" width="110">
+<img src="assets/icons/web/CSS3_logo_and_wordmark.svg.png" width="65" height="65" alt="CSS3"><br>
+<sub><b>CSS3</b></sub>
+</td>
 
-<img src="assets/icons/web/CSS3_logo_and_wordmark.svg.png"
-     width="65"
-     height="65"
-     alt="CSS3"
-     title="CSS3"/>
+<td align="center" width="110">
+<img src="assets/icons/web/React-icon.svg.png" width="65" height="65" alt="React"><br>
+<sub><b>React</b></sub>
+</td>
 
-&nbsp;&nbsp;&nbsp;
+<td align="center" width="110">
+<img src="assets/icons/web/Tailwind_CSS_Logo.png" width="65" height="65" alt="Tailwind CSS"><br>
+<sub><b>Tailwind CSS</b></sub>
+</td>
 
-<img src="assets/icons/web/React-icon.svg.png"
-     width="65"
-     height="65"
-     alt="React"
-     title="React"/>
+<td align="center" width="110">
+<img src="assets/icons/web/Chart.js_logo.png" width="65" height="65" alt="Chart.js"><br>
+<sub><b>Chart.js</b></sub>
+</td>
 
-&nbsp;&nbsp;&nbsp;
+<td align="center" width="110">
+<img src="assets/icons/web/Vitejs-logo.png" width="65" height="65" alt="Vite"><br>
+<sub><b>Vite</b></sub>
+</td>
 
-<img src="assets/icons/web/Tailwind_CSS_Logo.png"
-     width="65"
-     height="65"
-     alt="Tailwind CSS"
-     title="Tailwind CSS"/>
+</tr>
+</table>
 
-&nbsp;&nbsp;&nbsp;
-
-<img src="assets/icons/web/Chart.js_logo.png"
-     width="65"
-     height="65"
-     alt="Chart.js"
-     title="Chart.js"/>
-
-&nbsp;&nbsp;&nbsp;
-
-<img src="assets/icons/web/Vitejs-logo.png"
-     width="65"
-     height="65"
-     alt="Vite"
-     title="Vite"/>
-
-</p>
-
-<br/>
+<br>
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!--                          BACKEND DEVELOPMENT                            -->
@@ -199,41 +163,33 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <h3 align="center">⚙️ Backend Development</h3>
 
-<p align="center">
+<table align="center">
+<tr>
 
-<img src="assets/icons/backend/Django_logo.png"
-     width="65"
-     height="65"
-     alt="Django"
-     title="Django"/>
+<td align="center" width="120">
+<img src="assets/icons/backend/Django_logo.png" width="65" height="65" alt="Django"><br>
+<sub><b>Django</b></sub>
+</td>
 
-&nbsp;&nbsp;&nbsp;
+<td align="center" width="120">
+<img src="assets/icons/backend/Flask_logo.png" width="65" height="65" alt="Flask"><br>
+<sub><b>Flask</b></sub>
+</td>
 
-<img src="assets/icons/backend/Flask_logo.png"
-     width="65"
-     height="65"
-     alt="Flask"
-     title="Flask"/>
+<td align="center" width="120">
+<img src="assets/icons/backend/Node.js_logo.png" width="65" height="65" alt="Node.js"><br>
+<sub><b>Node.js</b></sub>
+</td>
 
-&nbsp;&nbsp;&nbsp;
+<td align="center" width="120">
+<img src="assets/icons/backend/Spring_Boot.png" width="65" height="65" alt="Spring Boot"><br>
+<sub><b>Spring Boot</b></sub>
+</td>
 
-<img src="assets/icons/backend/Node.js_logo.png"
-     width="65"
-     height="65"
-     alt="Node.js"
-     title="Node.js"/>
+</tr>
+</table>
 
-&nbsp;&nbsp;&nbsp;
-
-<img src="assets/icons/backend/Spring_Boot.png"
-     width="65"
-     height="65"
-     alt="Spring Boot"
-     title="Spring Boot"/>
-
-</p>
-
-<br/>
+<br>
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!--                              DATABASES                                  -->
@@ -241,41 +197,33 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <h3 align="center">🗄️ Databases</h3>
 
-<p align="center">
+<table align="center">
+<tr>
 
-<img src="assets/icons/databases/Database-mysql.png"
-     width="65"
-     height="65"
-     alt="MySQL"
-     title="MySQL"/>
+<td align="center" width="120">
+<img src="assets/icons/databases/Database-mysql.png" width="65" height="65" alt="MySQL"><br>
+<sub><b>MySQL</b></sub>
+</td>
 
-&nbsp;&nbsp;&nbsp;
+<td align="center" width="120">
+<img src="assets/icons/databases/MongoDB_Logo.png" width="65" height="65" alt="MongoDB"><br>
+<sub><b>MongoDB</b></sub>
+</td>
 
-<img src="assets/icons/databases/MongoDB_Logo.png"
-     width="65"
-     height="65"
-     alt="MongoDB"
-     title="MongoDB"/>
+<td align="center" width="120">
+<img src="assets/icons/databases/Postgresql_elephant.png" width="65" height="65" alt="PostgreSQL"><br>
+<sub><b>PostgreSQL</b></sub>
+</td>
 
-&nbsp;&nbsp;&nbsp;
+<td align="center" width="120">
+<img src="assets/icons/databases/SQLite_Logo_4.png" width="65" height="65" alt="SQLite"><br>
+<sub><b>SQLite</b></sub>
+</td>
 
-<img src="assets/icons/databases/Postgresql_elephant.png"
-     width="65"
-     height="65"
-     alt="PostgreSQL"
-     title="PostgreSQL"/>
+</tr>
+</table>
 
-&nbsp;&nbsp;&nbsp;
-
-<img src="assets/icons/databases/SQLite_Logo_4.png"
-     width="65"
-     height="65"
-     alt="SQLite"
-     title="SQLite"/>
-
-</p>
-
-<br/>
+<br>
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!--                         AI & MACHINE LEARNING                           -->
@@ -283,49 +231,38 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <h3 align="center">🤖 AI & Machine Learning</h3>
 
-<p align="center">
+<table align="center">
+<tr>
 
-<img src="assets/icons/ai-ml/TensorFlow_logo.png"
-     width="65"
-     height="65"
-     alt="TensorFlow"
-     title="TensorFlow"/>
+<td align="center" width="120">
+<img src="assets/icons/ai-ml/TensorFlow_logo.png" width="65" height="65" alt="TensorFlow"><br>
+<sub><b>TensorFlow</b></sub>
+</td>
 
-&nbsp;&nbsp;&nbsp;
+<td align="center" width="120">
+<img src="assets/icons/ai-ml/Keras_logo.png" width="65" height="65" alt="Keras"><br>
+<sub><b>Keras</b></sub>
+</td>
 
-<img src="assets/icons/ai-ml/Keras_logo.png"
-     width="65"
-     height="65"
-     alt="Keras"
-     title="Keras"/>
+<td align="center" width="120">
+<img src="assets/icons/ai-ml/OpenCV_logo_white.png" width="65" height="65" alt="OpenCV"><br>
+<sub><b>OpenCV</b></sub>
+</td>
 
-&nbsp;&nbsp;&nbsp;
+<td align="center" width="120">
+<img src="assets/icons/ai-ml/Scikit_learn_logo_small.png" width="65" height="65" alt="Scikit-learn"><br>
+<sub><b>Scikit-learn</b></sub>
+</td>
 
-<img src="assets/icons/ai-ml/OpenCV_logo_white.png"
-     width="65"
-     height="65"
-     alt="OpenCV"
-     title="OpenCV"/>
+<td align="center" width="120">
+<img src="assets/icons/ai-ml/NumPy_logo_2020.png" width="65" height="65" alt="NumPy"><br>
+<sub><b>NumPy</b></sub>
+</td>
 
-&nbsp;&nbsp;&nbsp;
+</tr>
+</table>
 
-<img src="assets/icons/ai-ml/Scikit_learn_logo_small.png"
-     width="65"
-     height="65"
-     alt="Scikit-learn"
-     title="Scikit-learn"/>
-
-&nbsp;&nbsp;&nbsp;
-
-<img src="assets/icons/ai-ml/NumPy_logo_2020.png"
-     width="65"
-     height="65"
-     alt="NumPy"
-     title="NumPy"/>
-
-</p>
-
-<br/>
+<br>
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!--                       DATA SCIENCE & ANALYTICS                          -->
@@ -333,49 +270,38 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <h3 align="center">📊 Data Science & Analytics</h3>
 
-<p align="center">
+<table align="center">
+<tr>
 
-<img src="assets/icons/data-science/Pandas_logo.png"
-     width="65"
-     height="65"
-     alt="Pandas"
-     title="Pandas"/>
+<td align="center" width="120">
+<img src="assets/icons/data-science/Pandas_logo.png" width="65" height="65" alt="Pandas"><br>
+<sub><b>Pandas</b></sub>
+</td>
 
-&nbsp;&nbsp;&nbsp;
+<td align="center" width="120">
+<img src="assets/icons/data-science/SCIPY_2.png" width="65" height="65" alt="SciPy"><br>
+<sub><b>SciPy</b></sub>
+</td>
 
-<img src="assets/icons/data-science/SCIPY_2.png"
-     width="65"
-     height="65"
-     alt="SciPy"
-     title="SciPy"/>
+<td align="center" width="120">
+<img src="assets/icons/data-science/Matplotlib_icon.png" width="65" height="65" alt="Matplotlib"><br>
+<sub><b>Matplotlib</b></sub>
+</td>
 
-&nbsp;&nbsp;&nbsp;
+<td align="center" width="120">
+<img src="assets/icons/data-science/logo-seaborn.png" width="65" height="65" alt="Seaborn"><br>
+<sub><b>Seaborn</b></sub>
+</td>
 
-<img src="assets/icons/data-science/Matplotlib_icon.png"
-     width="65"
-     height="65"
-     alt="Matplotlib"
-     title="Matplotlib"/>
+<td align="center" width="120">
+<img src="assets/icons/microsoft/New_Power_BI_Logo.png" width="65" height="65" alt="Power BI"><br>
+<sub><b>Power BI</b></sub>
+</td>
 
-&nbsp;&nbsp;&nbsp;
+</tr>
+</table>
 
-<img src="assets/icons/data-science/logo-seaborn.png"
-     width="65"
-     height="65"
-     alt="Seaborn"
-     title="Seaborn"/>
-
-&nbsp;&nbsp;&nbsp;
-
-<img src="assets/icons/microsoft/New_Power_BI_Logo.png"
-     width="65"
-     height="65"
-     alt="Power BI"
-     title="Power BI"/>
-
-</p>
-
-<br/>
+<br>
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!--                         DESKTOP DEVELOPMENT                             -->
@@ -383,25 +309,23 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <h3 align="center">🖥️ Desktop Development</h3>
 
-<p align="center">
+<table align="center">
+<tr>
 
-<img src="assets/icons/desktop/Python_and_Qt.png"
-     width="65"
-     height="65"
-     alt="Python & Qt"
-     title="Python & Qt"/>
+<td align="center" width="140">
+<img src="assets/icons/desktop/Python_and_Qt.png" width="65" height="65" alt="Python & Qt"><br>
+<sub><b>Python & Qt</b></sub>
+</td>
 
-&nbsp;&nbsp;&nbsp;
+<td align="center" width="140">
+<img src="assets/icons/desktop/JavaFX_text_logo.png" width="75" height="65" alt="JavaFX"><br>
+<sub><b>JavaFX</b></sub>
+</td>
 
-<img src="assets/icons/desktop/JavaFX_text_logo.png"
-     width="75"
-     height="65"
-     alt="JavaFX"
-     title="JavaFX"/>
+</tr>
+</table>
 
-</p>
-
-<br/>
+<br>
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!--                         ADOBE CREATIVE SUITE                            -->
@@ -409,144 +333,105 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <h3 align="center">🎨 Adobe Creative Suite</h3>
 
-<h4 align="center">🖌️ Design & Graphics</h4>
+<table align="center">
+<tr>
 
-<p align="center">
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_Photoshop_CS3_icon.png" width="60" height="60" alt="Adobe Photoshop"><br>
+<sub><b>Photoshop</b></sub>
+</td>
 
-<img src="assets/icons/adobe/Adobe_Photoshop_CS3_icon.png"
-     width="60"
-     alt="Adobe Photoshop"
-     title="Adobe Photoshop"/>
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_Illustrator_CS3_icon.png" width="60" height="60" alt="Adobe Illustrator"><br>
+<sub><b>Illustrator</b></sub>
+</td>
 
-&nbsp;&nbsp;
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_InDesign_CS3_icon.png" width="60" height="60" alt="Adobe InDesign"><br>
+<sub><b>InDesign</b></sub>
+</td>
 
-<img src="assets/icons/adobe/Adobe_Illustrator_CS3_icon.png"
-     width="60"
-     alt="Adobe Illustrator"
-     title="Adobe Illustrator"/>
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_InCopy_CS3_icon.png" width="60" height="60" alt="Adobe InCopy"><br>
+<sub><b>InCopy</b></sub>
+</td>
 
-&nbsp;&nbsp;
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_Fireworks_CS3_icon.png" width="60" height="60" alt="Adobe Fireworks"><br>
+<sub><b>Fireworks</b></sub>
+</td>
 
-<img src="assets/icons/adobe/Adobe_InDesign_CS3_icon.png"
-     width="60"
-     alt="Adobe InDesign"
-     title="Adobe InDesign"/>
+</tr>
 
-&nbsp;&nbsp;
+<tr>
 
-<img src="assets/icons/adobe/Adobe_InCopy_CS3_icon.png"
-     width="60"
-     alt="Adobe InCopy"
-     title="Adobe InCopy"/>
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_Premiere_Pro_CS3_icon.png" width="60" height="60" alt="Adobe Premiere Pro"><br>
+<sub><b>Premiere Pro</b></sub>
+</td>
 
-&nbsp;&nbsp;
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_After_Effects_CS3_icon.png" width="60" height="60" alt="Adobe After Effects"><br>
+<sub><b>After Effects</b></sub>
+</td>
 
-<img src="assets/icons/adobe/Adobe_Fireworks_CS3_icon.png"
-     width="60"
-     alt="Adobe Fireworks"
-     title="Adobe Fireworks"/>
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_Flash_Professional_CS3_icon.png" width="60" height="60" alt="Adobe Flash Professional"><br>
+<sub><b>Flash</b></sub>
+</td>
 
-</p>
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_Encore_CS3_icon.png" width="60" height="60" alt="Adobe Encore"><br>
+<sub><b>Encore</b></sub>
+</td>
 
-<h4 align="center">🎬 Video, Motion & Interactive</h4>
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_Ultra_CS3_icon.png" width="60" height="60" alt="Adobe Ultra"><br>
+<sub><b>Ultra</b></sub>
+</td>
 
-<p align="center">
+</tr>
 
-<img src="assets/icons/adobe/Adobe_Premiere_Pro_CS3_icon.png"
-     width="60"
-     alt="Adobe Premiere Pro"
-     title="Adobe Premiere Pro"/>
+<tr>
 
-&nbsp;&nbsp;
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_Dreamweaver_CS3_icon.png" width="60" height="60" alt="Adobe Dreamweaver"><br>
+<sub><b>Dreamweaver</b></sub>
+</td>
 
-<img src="assets/icons/adobe/Adobe_After_Effects_CS3_icon.png"
-     width="60"
-     alt="Adobe After Effects"
-     title="Adobe After Effects"/>
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_Contribute_CS3_icon.png" width="60" height="60" alt="Adobe Contribute"><br>
+<sub><b>Contribute</b></sub>
+</td>
 
-&nbsp;&nbsp;
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_Bridge_CS3_icon.png" width="60" height="60" alt="Adobe Bridge"><br>
+<sub><b>Bridge</b></sub>
+</td>
 
-<img src="assets/icons/adobe/Adobe_Flash_Professional_CS3_icon.png"
-     width="60"
-     alt="Adobe Flash Professional"
-     title="Adobe Flash Professional"/>
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_Acrobat_v8.0_icon.png" width="60" height="60" alt="Adobe Acrobat"><br>
+<sub><b>Acrobat</b></sub>
+</td>
 
-&nbsp;&nbsp;
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_OnLocation_CS3_icon.png" width="60" height="60" alt="Adobe OnLocation"><br>
+<sub><b>OnLocation</b></sub>
+</td>
 
-<img src="assets/icons/adobe/Adobe_Encore_CS3_icon.png"
-     width="60"
-     alt="Adobe Encore"
-     title="Adobe Encore"/>
+</tr>
 
-&nbsp;&nbsp;
+<tr>
 
-<img src="assets/icons/adobe/Adobe_Ultra_CS3_icon.png"
-     width="60"
-     alt="Adobe Ultra"
-     title="Adobe Ultra"/>
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_SoundBooth_CS3_icon.png" width="60" height="60" alt="Adobe Soundbooth"><br>
+<sub><b>Soundbooth</b></sub>
+</td>
 
-</p>
+</tr>
+</table>
 
-<h4 align="center">🌐 Web, Publishing & Workflow</h4>
-
-<p align="center">
-
-<img src="assets/icons/adobe/Adobe_Dreamweaver_CS3_icon.png"
-     width="60"
-     alt="Adobe Dreamweaver"
-     title="Adobe Dreamweaver"/>
-
-&nbsp;&nbsp;
-
-<img src="assets/icons/adobe/Adobe_Contribute_CS3_icon.png"
-     width="60"
-     alt="Adobe Contribute"
-     title="Adobe Contribute"/>
-
-&nbsp;&nbsp;
-
-<img src="assets/icons/adobe/Adobe_Bridge_CS3_icon.png"
-     width="60"
-     alt="Adobe Bridge"
-     title="Adobe Bridge"/>
-
-&nbsp;&nbsp;
-
-<img src="assets/icons/adobe/Adobe_Acrobat_v8.0_icon.png"
-     width="60"
-     alt="Adobe Acrobat"
-     title="Adobe Acrobat"/>
-
-&nbsp;&nbsp;
-
-<img src="assets/icons/adobe/Adobe_OnLocation_CS3_icon.png"
-     width="60"
-     alt="Adobe OnLocation"
-     title="Adobe OnLocation"/>
-
-</p>
-
-<h4 align="center">🎧 Audio</h4>
-
-<p align="center">
-
-<img src="assets/icons/adobe/Adobe_SoundBooth_CS3_icon.png"
-     width="60"
-     alt="Adobe Soundbooth"
-     title="Adobe Soundbooth"/>
-
-</p>
-
-<p align="center">
-
-<img src="assets/icons/adobe/Adobe_Creative_Suite_3_logo.png"
-     width="100"
-     alt="Adobe Creative Suite 3"
-     title="Adobe Creative Suite 3"/>
-
-</p>
-
-<br/>
+<br>
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!--                           MICROSOFT OFFICE                              -->
@@ -554,64 +439,54 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <h3 align="center">📊 Microsoft Office</h3>
 
-<p align="center">
+<table align="center">
+<tr>
 
-<img src="assets/icons/microsoft/Microsoft_Office_Word_(2019-2025).png"
-     width="60"
-     alt="Microsoft Word"
-     title="Microsoft Word"/>
+<td align="center" width="115">
+<img src="assets/icons/microsoft/Microsoft_Office_Word_(2019-2025).png" width="60" height="60" alt="Microsoft Word"><br>
+<sub><b>Word</b></sub>
+</td>
 
-&nbsp;&nbsp;
+<td align="center" width="115">
+<img src="assets/icons/microsoft/Microsoft_Office_Excel_(2019-2025).png" width="60" height="60" alt="Microsoft Excel"><br>
+<sub><b>Excel</b></sub>
+</td>
 
-<img src="assets/icons/microsoft/Microsoft_Office_Excel_(2019-2025).png"
-     width="60"
-     alt="Microsoft Excel"
-     title="Microsoft Excel"/>
+<td align="center" width="115">
+<img src="assets/icons/microsoft/Microsoft_Office_PowerPoint_(2019-2025).png" width="60" height="60" alt="Microsoft PowerPoint"><br>
+<sub><b>PowerPoint</b></sub>
+</td>
 
-&nbsp;&nbsp;
+<td align="center" width="115">
+<img src="assets/icons/microsoft/Microsoft_Office_Access_(2019-2025).png" width="60" height="60" alt="Microsoft Access"><br>
+<sub><b>Access</b></sub>
+</td>
 
-<img src="assets/icons/microsoft/Microsoft_Office_PowerPoint_(2019-2025).png"
-     width="60"
-     alt="Microsoft PowerPoint"
-     title="Microsoft PowerPoint"/>
+<td align="center" width="115">
+<img src="assets/icons/microsoft/Microsoft_Office_Outlook_(2018-2024).png" width="60" height="60" alt="Microsoft Outlook"><br>
+<sub><b>Outlook</b></sub>
+</td>
 
-&nbsp;&nbsp;
+<td align="center" width="115">
+<img src="assets/icons/microsoft/Microsoft_Office_OneNote_(2019-2025).png" width="60" height="60" alt="Microsoft OneNote"><br>
+<sub><b>OneNote</b></sub>
+</td>
 
-<img src="assets/icons/microsoft/Microsoft_Office_Access_(2019-2025).png"
-     width="60"
-     alt="Microsoft Access"
-     title="Microsoft Access"/>
+<td align="center" width="115">
+<img src="assets/icons/microsoft/Microsoft_Office_Publisher_(2019-present).png" width="60" height="60" alt="Microsoft Publisher"><br>
+<sub><b>Publisher</b></sub>
+</td>
 
-&nbsp;&nbsp;
+</tr>
+</table>
 
-<img src="assets/icons/microsoft/Microsoft_Office_Outlook_(2018-2024).png"
-     width="60"
-     alt="Microsoft Outlook"
-     title="Microsoft Outlook"/>
-
-&nbsp;&nbsp;
-
-<img src="assets/icons/microsoft/Microsoft_Office_OneNote_(2019-2025).png"
-     width="60"
-     alt="Microsoft OneNote"
-     title="Microsoft OneNote"/>
-
-&nbsp;&nbsp;
-
-<img src="assets/icons/microsoft/Microsoft_Office_Publisher_(2019-present).png"
-     width="60"
-     alt="Microsoft Publisher"
-     title="Microsoft Publisher"/>
-
-</p>
+<br>
 
 <p align="center">
-
-<img src="assets/icons/microsoft/Microsoft_Office_Logo_(2019).png"
-     width="100"
-     alt="Microsoft Office"
-     title="Microsoft Office"/>
-
+  <img src="assets/icons/microsoft/Microsoft_Office_Logo_(2019).png"
+       width="100"
+       alt="Microsoft Office"
+       title="Microsoft Office">
 </p>
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
