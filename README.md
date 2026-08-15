@@ -443,7 +443,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 <tr>
 
 <td align="center" width="115">
-<img src="assets/icons/microsoft/Microsoft_Office_Word_(2019-2025).png" width="60" height="60" alt="Microsoft Word"><br>
+<img src="assets/icons/microsoft/Microsoft_Office_Word_(2019–2025).png" width="60" height="60" alt="Microsoft Word"><br>
 <sub><b>Word</b></sub>
 </td>
 
