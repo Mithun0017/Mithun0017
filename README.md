@@ -201,7 +201,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 <tr>
 
 <td align="center" width="120">
-<img src="assets/icons/databases/Database-mysql.png" width="65" height="65" alt="MySQL"><br>
+<img src="assets/icons/databases/logo-mysql-170x115.png" width="65" height="65" alt="MySQL"><br>
 <sub><b>MySQL</b></sub>
 </td>
 
@@ -245,7 +245,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 </td>
 
 <td align="center" width="120">
-<img src="assets/icons/ai-ml/OpenCV_logo_white.png" width="65" height="65" alt="OpenCV"><br>
+<img src="assets/icons/ai-ml/OpenCV_logo_white_.png" width="65" height="65" alt="OpenCV"><br>
 <sub><b>OpenCV</b></sub>
 </td>
 
@@ -289,7 +289,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 </td>
 
 <td align="center" width="120">
-<img src="assets/icons/data-science/logo-seaborn.png" width="65" height="65" alt="Seaborn"><br>
+<img src="assets/icons/data-science/Logo-seaborn.png" width="65" height="65" alt="Seaborn"><br>
 <sub><b>Seaborn</b></sub>
 </td>
 
@@ -386,7 +386,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 </td>
 
 <td align="center" width="110">
-<img src="assets/icons/adobe/Adobe_InCopy_CS3_icon.png" width="60" height="60" alt="Adobe InCopy"><br>
+<img src="assets/icons/adobe/Adobe_InCopy_CS3_Icon.png" width="60" height="60" alt="Adobe InCopy"><br>
 <sub><b>InCopy</b></sub>
 </td>
 
@@ -401,7 +401,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 </td>
 
 <td align="center" width="110">
-<img src="assets/icons/adobe/Adobe_Photographer_CS3_icon.png" width="60" height="60" alt="Adobe Photoshop"><br>
+<img src="assets/icons/adobe/Adobe_Photoshop_CS3_icon.png" width="60" height="60" alt="Adobe Photoshop"><br>
 <sub><b>Photoshop</b></sub>
 </td>
 
@@ -440,12 +440,12 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 </td>
 
 <td align="center" width="115">
-<img src="assets/icons/microsoft/Microsoft_Office_Excel_(2019-2025).png" width="60" height="60" alt="Microsoft Excel"><br>
+<img src="assets/icons/microsoft/Microsoft_Office_Excel_(2019–2025).png" width="60" height="60" alt="Microsoft Excel"><br>
 <sub><b>Excel</b></sub>
 </td>
 
 <td align="center" width="115">
-<img src="assets/icons/microsoft/Microsoft_Office_PowerPoint_(2019-2025).png" width="60" height="60" alt="Microsoft PowerPoint"><br>
+<img src="assets/icons/microsoft/Microsoft_Office_PowerPoint_(2019–2025).png" width="60" height="60" alt="Microsoft PowerPoint"><br>
 <sub><b>PowerPoint</b></sub>
 </td>
 
@@ -455,12 +455,12 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 </td>
 
 <td align="center" width="115">
-<img src="assets/icons/microsoft/Microsoft_Office_Outlook_(2018-2024).png" width="60" height="60" alt="Microsoft Outlook"><br>
+<img src="assets/icons/microsoft/Microsoft_Office_Outlook_(2018–2024).png" width="60" height="60" alt="Microsoft Outlook"><br>
 <sub><b>Outlook</b></sub>
 </td>
 
 <td align="center" width="115">
-<img src="assets/icons/microsoft/Microsoft_Office_OneNote_(2019-2025).png" width="60" height="60" alt="Microsoft OneNote"><br>
+<img src="assets/icons/microsoft/Microsoft_Office_OneNote_(2019–2025).png" width="60" height="60" alt="Microsoft OneNote"><br>
 <sub><b>OneNote</b></sub>
 </td>
 
