@@ -337,37 +337,8 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 <tr>
 
 <td align="center" width="110">
-<img src="assets/icons/adobe/Adobe_Photoshop_CS3_icon.png" width="60" height="60" alt="Adobe Photoshop"><br>
-<sub><b>Photoshop</b></sub>
-</td>
-
-<td align="center" width="110">
-<img src="assets/icons/adobe/Adobe_Illustrator_CS3_icon.png" width="60" height="60" alt="Adobe Illustrator"><br>
-<sub><b>Illustrator</b></sub>
-</td>
-
-<td align="center" width="110">
-<img src="assets/icons/adobe/Adobe_InDesign_CS3_icon.png" width="60" height="60" alt="Adobe InDesign"><br>
-<sub><b>InDesign</b></sub>
-</td>
-
-<td align="center" width="110">
-<img src="assets/icons/adobe/Adobe_InCopy_CS3_icon.png" width="60" height="60" alt="Adobe InCopy"><br>
-<sub><b>InCopy</b></sub>
-</td>
-
-<td align="center" width="110">
-<img src="assets/icons/adobe/Adobe_Fireworks_CS3_icon.png" width="60" height="60" alt="Adobe Fireworks"><br>
-<sub><b>Fireworks</b></sub>
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center" width="110">
-<img src="assets/icons/adobe/Adobe_Premiere_Pro_CS3_icon.png" width="60" height="60" alt="Adobe Premiere Pro"><br>
-<sub><b>Premiere Pro</b></sub>
+<img src="assets/icons/adobe/Adobe_Acrobat_v8.0_icon.png" width="60" height="60" alt="Adobe Acrobat"><br>
+<sub><b>Acrobat</b></sub>
 </td>
 
 <td align="center" width="110">
@@ -376,27 +347,8 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 </td>
 
 <td align="center" width="110">
-<img src="assets/icons/adobe/Adobe_Flash_Professional_CS3_icon.png" width="60" height="60" alt="Adobe Flash Professional"><br>
-<sub><b>Flash</b></sub>
-</td>
-
-<td align="center" width="110">
-<img src="assets/icons/adobe/Adobe_Encore_CS3_icon.png" width="60" height="60" alt="Adobe Encore"><br>
-<sub><b>Encore</b></sub>
-</td>
-
-<td align="center" width="110">
-<img src="assets/icons/adobe/Adobe_Ultra_CS3_icon.png" width="60" height="60" alt="Adobe Ultra"><br>
-<sub><b>Ultra</b></sub>
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center" width="110">
-<img src="assets/icons/adobe/Adobe_Dreamweaver_CS3_icon.png" width="60" height="60" alt="Adobe Dreamweaver"><br>
-<sub><b>Dreamweaver</b></sub>
+<img src="assets/icons/adobe/Adobe_Bridge_CS3_icon.png" width="60" height="60" alt="Adobe Bridge"><br>
+<sub><b>Bridge</b></sub>
 </td>
 
 <td align="center" width="110">
@@ -405,18 +357,23 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 </td>
 
 <td align="center" width="110">
-<img src="assets/icons/adobe/Adobe_Bridge_CS3_icon.png" width="60" height="60" alt="Adobe Bridge"><br>
-<sub><b>Bridge</b></sub>
+<img src="assets/icons/adobe/Adobe_Dreamweaver_CS3_icon.png" width="60" height="60" alt="Adobe Dreamweaver"><br>
+<sub><b>Dreamweaver</b></sub>
 </td>
 
 <td align="center" width="110">
-<img src="assets/icons/adobe/Adobe_Acrobat_v8.0_icon.png" width="60" height="60" alt="Adobe Acrobat"><br>
-<sub><b>Acrobat</b></sub>
+<img src="assets/icons/adobe/Adobe_Encore_CS3_icon.png" width="60" height="60" alt="Adobe Encore"><br>
+<sub><b>Encore</b></sub>
 </td>
 
 <td align="center" width="110">
-<img src="assets/icons/adobe/Adobe_OnLocation_CS3_icon.png" width="60" height="60" alt="Adobe OnLocation"><br>
-<sub><b>OnLocation</b></sub>
+<img src="assets/icons/adobe/Adobe_Fireworks_CS3_icon.png" width="60" height="60" alt="Adobe Fireworks"><br>
+<sub><b>Fireworks</b></sub>
+</td>
+
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_Flash_Professional_CS3_icon.png" width="60" height="60" alt="Adobe Flash Professional"><br>
+<sub><b>Flash</b></sub>
 </td>
 
 </tr>
@@ -424,8 +381,43 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 <tr>
 
 <td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_Illustrator_CS3_icon.png" width="60" height="60" alt="Adobe Illustrator"><br>
+<sub><b>Illustrator</b></sub>
+</td>
+
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_InCopy_CS3_icon.png" width="60" height="60" alt="Adobe InCopy"><br>
+<sub><b>InCopy</b></sub>
+</td>
+
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_InDesign_CS3_icon.png" width="60" height="60" alt="Adobe InDesign"><br>
+<sub><b>InDesign</b></sub>
+</td>
+
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_OnLocation_CS3_icon.png" width="60" height="60" alt="Adobe OnLocation"><br>
+<sub><b>OnLocation</b></sub>
+</td>
+
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_Photographer_CS3_icon.png" width="60" height="60" alt="Adobe Photoshop"><br>
+<sub><b>Photoshop</b></sub>
+</td>
+
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_Premiere_Pro_CS3_icon.png" width="60" height="60" alt="Adobe Premiere Pro"><br>
+<sub><b>Premiere Pro</b></sub>
+</td>
+
+<td align="center" width="110">
 <img src="assets/icons/adobe/Adobe_SoundBooth_CS3_icon.png" width="60" height="60" alt="Adobe Soundbooth"><br>
 <sub><b>Soundbooth</b></sub>
+</td>
+
+<td align="center" width="110">
+<img src="assets/icons/adobe/Adobe_Ultra_CS3_icon.png" width="60" height="60" alt="Adobe Ultra"><br>
+<sub><b>Ultra</b></sub>
 </td>
 
 </tr>
