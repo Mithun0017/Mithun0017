@@ -69,7 +69,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <p align="center">
 
-<img src="programming/C_Logo.png"
+<img src="assets/icons/programming/C_Logo.png"
      width="65"
      height="65"
      alt="C"
@@ -77,7 +77,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="programming/C++_logo.png"
+<img src="assets/icons/programming/C++_logo.png"
      width="65"
      height="65"
      alt="C++"
@@ -85,7 +85,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="programming/Java-Logo.svg.png"
+<img src="assets/icons/programming/Java-Logo.svg.png"
      width="65"
      height="65"
      alt="Java"
@@ -93,7 +93,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="programming/JavaScript-logo.png"
+<img src="assets/icons/programming/JavaScript-logo.png"
      width="65"
      height="65"
      alt="JavaScript"
@@ -101,7 +101,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="programming/Kotlin_Icon.png"
+<img src="assets/icons/programming/Kotlin_Icon.png"
      width="65"
      height="65"
      alt="Kotlin"
@@ -109,7 +109,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="programming/new-php-logo.png"
+<img src="assets/icons/programming/new-php-logo.png"
      width="65"
      height="65"
      alt="PHP"
@@ -117,7 +117,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="programming/python-logo-only.png"
+<img src="assets/icons/programming/python-logo-only.png"
      width="65"
      height="65"
      alt="Python"
@@ -125,7 +125,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="programming/Typescript_logo_2020.png"
+<img src="assets/icons/programming/Typescript_logo_2020.png"
      width="65"
      height="65"
      alt="TypeScript"
@@ -143,7 +143,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <p align="center">
 
-<img src="web/HTML5_logo_and_wordmark.svg.png"
+<img src="assets/icons/web/HTML5_logo_and_wordmark.svg.png"
      width="65"
      height="65"
      alt="HTML5"
@@ -151,7 +151,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="web/CSS3_logo_and_wordmark.svg.png"
+<img src="assets/icons/web/CSS3_logo_and_wordmark.svg.png"
      width="65"
      height="65"
      alt="CSS3"
@@ -159,7 +159,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="web/React-icon.svg.png"
+<img src="assets/icons/web/React-icon.svg.png"
      width="65"
      height="65"
      alt="React"
@@ -167,7 +167,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="web/Tailwind_CSS_Logo.png"
+<img src="assets/icons/web/Tailwind_CSS_Logo.png"
      width="65"
      height="65"
      alt="Tailwind CSS"
@@ -175,7 +175,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="web/Chart.js_logo.png"
+<img src="assets/icons/web/Chart.js_logo.png"
      width="65"
      height="65"
      alt="Chart.js"
@@ -183,7 +183,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="web/Vitejs-logo.png"
+<img src="assets/icons/web/Vitejs-logo.png"
      width="65"
      height="65"
      alt="Vite"
@@ -201,7 +201,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <p align="center">
 
-<img src="backend/Django_logo.png"
+<img src="assets/icons/backend/Django_logo.png"
      width="65"
      height="65"
      alt="Django"
@@ -209,7 +209,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="backend/Flask_logo.png"
+<img src="assets/icons/backend/Flask_logo.png"
      width="65"
      height="65"
      alt="Flask"
@@ -217,7 +217,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="backend/Node.js_logo.png"
+<img src="assets/icons/backend/Node.js_logo.png"
      width="65"
      height="65"
      alt="Node.js"
@@ -225,7 +225,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="backend/Spring_Boot.png"
+<img src="assets/icons/backend/Spring_Boot.png"
      width="65"
      height="65"
      alt="Spring Boot"
@@ -243,7 +243,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <p align="center">
 
-<img src="databases/Database-mysql.png"
+<img src="assets/icons/databases/Database-mysql.png"
      width="65"
      height="65"
      alt="MySQL"
@@ -251,7 +251,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="databases/MongoDB_Logo.png"
+<img src="assets/icons/databases/MongoDB_Logo.png"
      width="65"
      height="65"
      alt="MongoDB"
@@ -259,7 +259,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="databases/Postgresql_elephant.png"
+<img src="assets/icons/databases/Postgresql_elephant.png"
      width="65"
      height="65"
      alt="PostgreSQL"
@@ -267,7 +267,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="databases/SQLite_Logo_4.png"
+<img src="assets/icons/databases/SQLite_Logo_4.png"
      width="65"
      height="65"
      alt="SQLite"
@@ -285,7 +285,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <p align="center">
 
-<img src="ai-ml/TensorFlow_logo.png"
+<img src="assets/icons/ai-ml/TensorFlow_logo.png"
      width="65"
      height="65"
      alt="TensorFlow"
@@ -293,7 +293,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="ai-ml/Keras_logo.png"
+<img src="assets/icons/ai-ml/Keras_logo.png"
      width="65"
      height="65"
      alt="Keras"
@@ -301,7 +301,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="ai-ml/OpenCV_logo_white.png"
+<img src="assets/icons/ai-ml/OpenCV_logo_white.png"
      width="65"
      height="65"
      alt="OpenCV"
@@ -309,7 +309,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="ai-ml/Scikit_learn_logo_small.png"
+<img src="assets/icons/ai-ml/Scikit_learn_logo_small.png"
      width="65"
      height="65"
      alt="Scikit-learn"
@@ -317,7 +317,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="ai-ml/NumPy_logo_2020.png"
+<img src="assets/icons/ai-ml/NumPy_logo_2020.png"
      width="65"
      height="65"
      alt="NumPy"
@@ -335,7 +335,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <p align="center">
 
-<img src="data-science/Pandas_logo.png"
+<img src="assets/icons/data-science/Pandas_logo.png"
      width="65"
      height="65"
      alt="Pandas"
@@ -343,7 +343,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="data-science/SCIPY_2.png"
+<img src="assets/icons/data-science/SCIPY_2.png"
      width="65"
      height="65"
      alt="SciPy"
@@ -351,7 +351,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="data-science/Matplotlib_icon.png"
+<img src="assets/icons/data-science/Matplotlib_icon.png"
      width="65"
      height="65"
      alt="Matplotlib"
@@ -359,7 +359,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="data-science/logo-seaborn.png"
+<img src="assets/icons/data-science/logo-seaborn.png"
      width="65"
      height="65"
      alt="Seaborn"
@@ -367,11 +367,11 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="microsoft/New_Power_BI_Logo.png"
+<img src="assets/icons/microsoft/New_Power_BI_Logo.png"
      width="65"
      height="65"
      alt="Power BI"
-     title="Microsoft Power BI"/>
+     title="Power BI"/>
 
 </p>
 
@@ -385,7 +385,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <p align="center">
 
-<img src="desktop/Python_and_Qt.png"
+<img src="assets/icons/desktop/Python_and_Qt.png"
      width="65"
      height="65"
      alt="Python & Qt"
@@ -393,7 +393,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 &nbsp;&nbsp;&nbsp;
 
-<img src="desktop/JavaFX_text_logo.png"
+<img src="assets/icons/desktop/JavaFX_text_logo.png"
      width="75"
      height="65"
      alt="JavaFX"
@@ -413,35 +413,35 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <p align="center">
 
-<img src="adobe/Adobe_Photoshop_CS3_icon.png"
+<img src="assets/icons/adobe/Adobe_Photoshop_CS3_icon.png"
      width="60"
      alt="Adobe Photoshop"
      title="Adobe Photoshop"/>
 
 &nbsp;&nbsp;
 
-<img src="adobe/Adobe_Illustrator_CS3_icon.png"
+<img src="assets/icons/adobe/Adobe_Illustrator_CS3_icon.png"
      width="60"
      alt="Adobe Illustrator"
      title="Adobe Illustrator"/>
 
 &nbsp;&nbsp;
 
-<img src="adobe/Adobe_InDesign_CS3_icon.png"
+<img src="assets/icons/adobe/Adobe_InDesign_CS3_icon.png"
      width="60"
      alt="Adobe InDesign"
      title="Adobe InDesign"/>
 
 &nbsp;&nbsp;
 
-<img src="adobe/Adobe_InCopy_CS3_icon.png"
+<img src="assets/icons/adobe/Adobe_InCopy_CS3_icon.png"
      width="60"
      alt="Adobe InCopy"
      title="Adobe InCopy"/>
 
 &nbsp;&nbsp;
 
-<img src="adobe/Adobe_Fireworks_CS3_icon.png"
+<img src="assets/icons/adobe/Adobe_Fireworks_CS3_icon.png"
      width="60"
      alt="Adobe Fireworks"
      title="Adobe Fireworks"/>
@@ -452,35 +452,35 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <p align="center">
 
-<img src="adobe/Adobe_Premiere_Pro_CS3_icon.png"
+<img src="assets/icons/adobe/Adobe_Premiere_Pro_CS3_icon.png"
      width="60"
      alt="Adobe Premiere Pro"
      title="Adobe Premiere Pro"/>
 
 &nbsp;&nbsp;
 
-<img src="adobe/Adobe_After_Effects_CS3_icon.png"
+<img src="assets/icons/adobe/Adobe_After_Effects_CS3_icon.png"
      width="60"
      alt="Adobe After Effects"
      title="Adobe After Effects"/>
 
 &nbsp;&nbsp;
 
-<img src="adobe/Adobe_Flash_Professional_CS3_icon.png"
+<img src="assets/icons/adobe/Adobe_Flash_Professional_CS3_icon.png"
      width="60"
      alt="Adobe Flash Professional"
      title="Adobe Flash Professional"/>
 
 &nbsp;&nbsp;
 
-<img src="adobe/Adobe_Encore_CS3_icon.png"
+<img src="assets/icons/adobe/Adobe_Encore_CS3_icon.png"
      width="60"
      alt="Adobe Encore"
      title="Adobe Encore"/>
 
 &nbsp;&nbsp;
 
-<img src="adobe/Adobe_Ultra_CS3_icon.png"
+<img src="assets/icons/adobe/Adobe_Ultra_CS3_icon.png"
      width="60"
      alt="Adobe Ultra"
      title="Adobe Ultra"/>
@@ -491,35 +491,35 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <p align="center">
 
-<img src="adobe/Adobe_Dreamweaver_CS3_icon.png"
+<img src="assets/icons/adobe/Adobe_Dreamweaver_CS3_icon.png"
      width="60"
      alt="Adobe Dreamweaver"
      title="Adobe Dreamweaver"/>
 
 &nbsp;&nbsp;
 
-<img src="adobe/Adobe_Contribute_CS3_icon.png"
+<img src="assets/icons/adobe/Adobe_Contribute_CS3_icon.png"
      width="60"
      alt="Adobe Contribute"
      title="Adobe Contribute"/>
 
 &nbsp;&nbsp;
 
-<img src="adobe/Adobe_Bridge_CS3_icon.png"
+<img src="assets/icons/adobe/Adobe_Bridge_CS3_icon.png"
      width="60"
      alt="Adobe Bridge"
      title="Adobe Bridge"/>
 
 &nbsp;&nbsp;
 
-<img src="adobe/Adobe_Acrobat_v8.0_icon.png"
+<img src="assets/icons/adobe/Adobe_Acrobat_v8.0_icon.png"
      width="60"
      alt="Adobe Acrobat"
      title="Adobe Acrobat"/>
 
 &nbsp;&nbsp;
 
-<img src="adobe/Adobe_OnLocation_CS3_icon.png"
+<img src="assets/icons/adobe/Adobe_OnLocation_CS3_icon.png"
      width="60"
      alt="Adobe OnLocation"
      title="Adobe OnLocation"/>
@@ -530,7 +530,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <p align="center">
 
-<img src="adobe/Adobe_SoundBooth_CS3_icon.png"
+<img src="assets/icons/adobe/Adobe_SoundBooth_CS3_icon.png"
      width="60"
      alt="Adobe Soundbooth"
      title="Adobe Soundbooth"/>
@@ -538,10 +538,12 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 </p>
 
 <p align="center">
-  <img src="adobe/Adobe_Creative_Suite_3_logo.png"
-       width="100"
-       alt="Adobe Creative Suite 3"
-       title="Adobe Creative Suite 3"/>
+
+<img src="assets/icons/adobe/Adobe_Creative_Suite_3_logo.png"
+     width="100"
+     alt="Adobe Creative Suite 3"
+     title="Adobe Creative Suite 3"/>
+
 </p>
 
 <br/>
@@ -552,72 +554,51 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <h3 align="center">📊 Microsoft Office</h3>
 
-<h4 align="center">📄 Productivity</h4>
-
 <p align="center">
 
-<img src="microsoft/Microsoft_Office_Word_(2019-2025).png"
+<img src="assets/icons/microsoft/Microsoft_Office_Word_(2019-2025).png"
      width="60"
      alt="Microsoft Word"
      title="Microsoft Word"/>
 
 &nbsp;&nbsp;
 
-<img src="microsoft/Microsoft_Office_OneNote_(2019-2025).png"
-     width="60"
-     alt="Microsoft OneNote"
-     title="Microsoft OneNote"/>
-
-</p>
-
-<h4 align="center">📈 Data & Business</h4>
-
-<p align="center">
-
-<img src="microsoft/Microsoft_Office_Excel_(2019-2025).png"
+<img src="assets/icons/microsoft/Microsoft_Office_Excel_(2019-2025).png"
      width="60"
      alt="Microsoft Excel"
      title="Microsoft Excel"/>
 
 &nbsp;&nbsp;
 
-<img src="microsoft/Microsoft_Office_Access_(2019-2025).png"
-     width="60"
-     alt="Microsoft Access"
-     title="Microsoft Access"/>
-
-&nbsp;&nbsp;
-
-<img src="microsoft/New_Power_BI_Logo.png"
-     width="60"
-     alt="Microsoft Power BI"
-     title="Microsoft Power BI"/>
-
-</p>
-
-<h4 align="center">🎤 Communication & Presentation</h4>
-
-<p align="center">
-
-<img src="microsoft/Microsoft_Office_PowerPoint_(2019-2025).png"
+<img src="assets/icons/microsoft/Microsoft_Office_PowerPoint_(2019-2025).png"
      width="60"
      alt="Microsoft PowerPoint"
      title="Microsoft PowerPoint"/>
 
 &nbsp;&nbsp;
 
-<img src="microsoft/Microsoft_Office_Outlook_(2018-2024).png"
+<img src="assets/icons/microsoft/Microsoft_Office_Access_(2019-2025).png"
+     width="60"
+     alt="Microsoft Access"
+     title="Microsoft Access"/>
+
+&nbsp;&nbsp;
+
+<img src="assets/icons/microsoft/Microsoft_Office_Outlook_(2018-2024).png"
      width="60"
      alt="Microsoft Outlook"
      title="Microsoft Outlook"/>
 
-</p>
+&nbsp;&nbsp;
 
-<h4 align="center">📰 Publishing</h4>
+<img src="assets/icons/microsoft/Microsoft_Office_OneNote_(2019-2025).png"
+     width="60"
+     alt="Microsoft OneNote"
+     title="Microsoft OneNote"/>
 
-<p align="center">
+&nbsp;&nbsp;
 
-<img src="microsoft/Microsoft_Office_Publisher_(2019-present).png"
+<img src="assets/icons/microsoft/Microsoft_Office_Publisher_(2019-present).png"
      width="60"
      alt="Microsoft Publisher"
      title="Microsoft Publisher"/>
@@ -625,10 +606,12 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 </p>
 
 <p align="center">
-  <img src="microsoft/Microsoft_Office_Logo_(2019).png"
-       width="100"
-       alt="Microsoft Office"
-       title="Microsoft Office"/>
+
+<img src="assets/icons/microsoft/Microsoft_Office_Logo_(2019).png"
+     width="100"
+     alt="Microsoft Office"
+     title="Microsoft Office"/>
+
 </p>
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
