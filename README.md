@@ -510,6 +510,8 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 
 <img src="https://leetcard.jacoblin.cool/Mithun0017?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode stats card" width="65%"/>
 
+<img src="https://codeforces-readme-stats.vercel.app/api/card?username=Mithun0017" alt="Codeforces stats card" width="65%"/>
+
 </div>
 
 <br/>
