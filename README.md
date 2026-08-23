@@ -504,6 +504,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 <a href="https://www.codechef.com/users/Mithun0017"><img src="https://img.shields.io/badge/CodeChef-0D1117?style=for-the-badge&logo=codechef&logoColor=58A6FF" title="CodeChef profile" alt="CodeChef"/></a>
 <a href="https://codeforces.com/profile/Mithun0017"><img src="https://img.shields.io/badge/Codeforces-0D1117?style=for-the-badge&logo=codeforces&logoColor=38BDF8" title="Codeforces profile" alt="Codeforces"/></a>
 <a href="https://unstop.com/u/Mithun0017"><img src="https://img.shields.io/badge/Unstop-0D1117?style=for-the-badge&logoColor=8B5CF6" title="Unstop profile" alt="Unstop"/></a>
+<a href="https://www.hackerearth.com/@mithun200617/"><img src="https://img.shields.io/badge/HackerEarth-0D1117?style=for-the-badge&logo=hackerearth&logoColor=58A6FF" title="HackerEarth profile" alt="HackerEarth"/></a>
 
 <br/><br/>
 
