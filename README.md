@@ -558,7 +558,7 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
   <a href="https://linkedin.com/in/Mithun0017"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
   <a href="https://x.com/mithun1710"><img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=F8FAFC" alt="X"/></a>
   <a href="https://instagram.com/_mithun0017"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=8B5CF6" alt="Instagram"/></a>
-  <a href="mailto:mithun0017@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Email"/></a>
+  <a href="mailto:mithun200617@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Email"/></a>
   <a href="https://www.twitch.tv/mithun0017"><img src="https://img.shields.io/badge/Twitch-0D1117?style=for-the-badge&logo=twitch&logoColor=9146FF&labelColor=0D1117" alt="Twitch" title="Follow on Twitch" /></a>
 <a href="https://www.reddit.com/user/Flimsy_Ad_561/"><img src="https://img.shields.io/badge/Reddit-0D1117?style=for-the-badge&logo=reddit&logoColor=FF4500&labelColor=0D1117" alt="Reddit" title="Follow on Reddit" /></a>
 </p>
