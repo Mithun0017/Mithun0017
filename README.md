@@ -72,43 +72,55 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 <table align="center">
 <tr>
 <td align="center" width="110">
-<img src="assets/icons/programming/C_Logo.png" width="65" height="65" alt="C"><br>
+<img src="assets/icons/programming/C_Logo.png" width="65" height="65"><br>
 <sub><b>C</b></sub>
 </td>
 
 <td align="center" width="110">
-<img src="assets/icons/programming/C++_logo.png" width="65" height="65" alt="C++"><br>
+<img src="assets/icons/programming/C++_logo.png" width="65" height="65"><br>
 <sub><b>C++</b></sub>
 </td>
 
 <td align="center" width="110">
-<img src="assets/icons/programming/Java-Logo.svg.png" width="65" height="65" alt="Java"><br>
+<img src="assets/icons/programming/Java-Logo.svg.png" width="65" height="65"><br>
 <sub><b>Java</b></sub>
 </td>
 
 <td align="center" width="110">
-<img src="assets/icons/programming/JavaScript-logo.png" width="65" height="65" alt="JavaScript"><br>
+<img src="assets/icons/programming/JavaScript-logo.png" width="65" height="65"><br>
 <sub><b>JavaScript</b></sub>
 </td>
 
 <td align="center" width="110">
-<img src="assets/icons/programming/Kotlin_Icon.png" width="65" height="65" alt="Kotlin"><br>
+<img src="assets/icons/programming/Kotlin_Icon.png" width="65" height="65"><br>
 <sub><b>Kotlin</b></sub>
 </td>
+</tr>
 
+<tr>
 <td align="center" width="110">
-<img src="assets/icons/programming/new-php-logo.png" width="65" height="65" alt="PHP"><br>
+<img src="assets/icons/programming/new-php-logo.png" width="65" height="65"><br>
 <sub><b>PHP</b></sub>
 </td>
 
 <td align="center" width="110">
-<img src="assets/icons/programming/python-logo-only.png" width="65" height="65" alt="Python"><br>
+<img src="assets/icons/programming/python-logo-only.png" width="65" height="65"><br>
 <sub><b>Python</b></sub>
 </td>
 
 <td align="center" width="110">
-<img src="assets/icons/programming/Typescript_logo_2020.png" width="65" height="65" alt="TypeScript"><br>
+<img src="assets/icons/programming/Typescript_logo_2020.png" width="65" height="65"><br>
 <sub><b>TypeScript</b></sub>
+</td>
+
+<td align="center" width="110">
+<img src="assets/icons/programming/R_logo.png" width="65" height="65"><br>
+<sub><b>R</b></sub>
+</td>
+
+<td align="center" width="110">
+<img src="assets/icons/programming/Perl.png" width="65" height="65"><br>
+<sub><b>Perl</b></sub>
 </td>
 </tr>
 </table>
