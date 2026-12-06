@@ -483,14 +483,6 @@ B.Tech CSE student at **SRM Institute of Science and Technology, Chennai**, buil
 <!--                              END                                        -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
-## Certifications
-
-- 🧠 19 Anthropic Skilljar certifications — Claude development, Anthropic API, agentic AI, MCP, AWS Bedrock, Google Cloud Vertex AI
-- 📊 IBM SkillsBuild Data Analytics track (7 courses)
-- ☁️ AWS AI Practitioner Learning Plan
-- 🔐 IBM SkillsBuild Cybersecurity (7 certifications)
-- 🎓 University of Maryland (Robert H. Smith School of Business) — AI and Career Empowerment certificate
-
 <br/>
 
 <img src="https://github.com/Mithun0017/Mithun0017/raw/main/assets/divider.svg" width="100%" alt="" />
